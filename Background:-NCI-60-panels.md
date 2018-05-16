@@ -1,0 +1,1 @@
+This will detail the background of NCI-60 panel. Its utility in cancer research. Also peculiar features about its data handling.
