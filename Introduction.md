@@ -4,4 +4,4 @@ This page will contain the broad idea to project and will summarize the state of
 
 Attempting to upload another picture:
 
-https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Picture1.png
+![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Picture1.png)
