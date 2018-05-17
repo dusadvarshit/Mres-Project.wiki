@@ -22,15 +22,16 @@ I consulted the original publication again on more details about their simulatio
 As it can be seen from the above figure that the discrepancy between L-Lactate and D-Lactate cannot be resolved even using these updated conditions. I have detailed possible reasons based on my interpretation of the matter that why these results may have differed
 
 `There are 3 possible reasons for this deviation in the results from our results from the published results.`
+
 `1. An inherent inaccuracy in the model itself. (Possible though means disastrous consequences for us)`
 
 `2. I simulated the media and environment condition inaccurately. (Very possible though either we have to inquire from Ruppin lab the exact constraints they used or identify experimental realistic constraints ourselves).`
 
 `3. The results show only one of the extreme boundary condition of the constrained space and random sampling across will give the same results. `
 
-   `3a> The original published results had their fluxes being averaged over 1000 samplings from the constrained space of solutions.`
+     `3a> The original published results had their fluxes being averaged over 1000 samplings from the constrained space of solutions.`
 
-   `3b> My results have not been produced after random sampling. It is known that not doing random sampling provides gives inaccurate results. However, I have been yet unable to utilize the sampling function in COBRA toolbox due to some dependency error. Also, the original authors used a different method out of COBRA for all their analysis. Can the results vary because of them we yet do not know?`
+    `3b> My results have not been produced after random sampling. It is known that not doing random sampling provides gives inaccurate results. However, I have been yet unable to utilize the sampling function in COBRA toolbox due to some dependency error. Also, the original authors used a different method out of COBRA for all their analysis. Can the results vary because of them we yet do not know?`
 
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Model%20Verification/Fix%20L%20Lactate.png)
 
