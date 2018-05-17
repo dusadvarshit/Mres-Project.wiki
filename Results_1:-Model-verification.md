@@ -33,7 +33,12 @@ As it can be seen from the above figure that the discrepancy between L-Lactate a
 
     `3b> My results have not been produced after random sampling. It is known that not doing random sampling provides gives inaccurate results. However, I have been yet unable to utilize the sampling function in COBRA toolbox due to some dependency error. Also, the original authors used a different method out of COBRA for all their analysis. Can the results vary because of them we yet do not know?`
 
+I attempted another strategy to find a workaround this issue. Since we know for sure L-Lactate is predominantly present in almost all cancer cells due to Warburg effect. Therefore, I decided to constraint the L-Lactate production itself. The value used for fixing the L-Lactate was estimated using "Flux Variability analysis" where the maximum and minimum possible secretion of Lactate under the maximized biomass production. The results from this simulation are presented below.
+
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Model%20Verification/Fix%20L%20Lactate.png)
 
+As it can be seen that when L-Lactate is fixed as a constraint then D-Lactate is completely removed from the picture. This can mean that we can perhaps add fixing L-Lactate among our list of environmental constraints on the model to improve its accuracy to the real-world scenario.
 
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Model%20Verification/Comparison%20with%20Jain.png)
+
+In 2012, a research group from Broad Institute, MIT published a finding in which they measured the metabolic influx and outflux of >100 different metabolites in all the NCI-60 cell lines. However, our results were not aligned with their results as well. This brings forth the question of the "proper conditions" for simulations. Also the unit in which the measured fluxes were reported and the COBRA toolbox deals are different. In these units, a "factor of gram dry weight has to be known". Unfortunately, this is not a universal constant and differ from the cell line. Due to lack of publication grounded in both genome-scale analysis and metabolomics community this factor for NCI-60 cell line is not easily accessible.
