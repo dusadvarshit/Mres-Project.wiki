@@ -14,8 +14,19 @@ In the figure below the comparison in the change of percentile of pageranks of "
 
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Pagerank%20Percentile%20comparison.png)
 
-It can be observed in the figure that a large number of reactions have same pagerank percentile in both aerobic and anerobic conditions but there are numerous other reactions where the pagerank is starkly different in both the situations. 
+It can be observed in the figure that a large number of reactions have same PageRank percentile in both aerobic and anaerobic conditions but there are numerous other reactions where the PageRank is starkly different in both the situations. 
+These reactions are of high interest as they can provide some insight into metabolic differences occurring between both the scenarios. The reactions which lie on the axis are particularly interesting because they mean that in one condition the PageRank percentile is zero and in other situation, it is non zero (and at least >20). 
 
+`However, what still remains is the puzzling matter is how to quantitatively evaluate any differences lying between these conditions.`
 
+**Pagerank percentile change Vs Absloute Flux difference**
+
+In the "important reactions" (as described above) change in absolute flux and change in PageRank percentile was plotted against each other. The idea was to compare if change in percentile indeed gives more information than just change in fluxes. If it does then how much of that information is valuable and what insights can be derived from it.
+
+The results are plotted in the figure below.
 
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Pagerank%20percentile%20vs%20absolute%20flux%20difference%20(BT-549).png)
+
+It can indeed be observed that there is more variation in the level of PageRank percentile then there is a change in absolute fluxes. In fact, it can be seen that at a given value of absolute change in flux there is spectrum of change in pagerank values. Alternatively put, it means that for same change in flux values different reactions go through different changes in pagerank. This is worth investigating further into.
+
+`However, the question still remains how to analyze these changes in a "useful" manner which provides valuable biological insights.`
