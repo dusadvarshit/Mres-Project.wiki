@@ -10,7 +10,7 @@ The flux balance analysis was applied on all the genome-scale models of NCI-60 c
 
 The entries in flux vector were permuted among themselves such that reactions are now paired with a flux value which is different from what they got after FBA analysis. After this all the reactions were passed through MFG algorithm to develop a network graph and pagerank was applied to identify the importance of each of the reactions. In general, large number of reactions have same pagerank owing to the fact that they have very poor utility in the entire network. We compare the number of reactions which have higher pagerank than this minimum pagerank and compare in the randomized and non-randomized situation. 
 
-![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Model%20Randomization/Randomization_S.png)
+![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Model%20Randomization/Randomization_flux.png)
 
 In the figure above comparison for both aerobic and anaerobic condition has been made. In both the cases "number of important reactions" were computed based on the idea that how many reactions have pagerank higher than the minimum pagerank observed. In both aerobic and anaerobic conditions for all the cell line this value lies between 600-700. However, for each of those cell lines, the number of important reactions was almost half the number (~300). Furthermore, the number of reactions which end up being common are approximately ~50. This confirms both the fact that the dependency of the network is not only dependent on the flux vector but if the vector is arbitrarily chosen and does not accurately reflect the real world properties then the network structure is significantly different then the one with more realistic one. In the figure above each flux vector was only randomized once for each of those cells lines. We wondered if randomizing the same flux would give different results and if some of those results would be very identical to FBA generated flux vector.
 
@@ -27,6 +27,6 @@ Similar to above, this time the stoichiometric matrix was randomized. We randomi
 
 The results are summarized in figure below.
 
-![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Model%20Randomization/Randomization_flux.png)
+![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Model%20Randomization/Randomization_S.png)
 
 As it can be seen that the randomizing stoichiometry has disastrous consequences for network. While in non randomized network the number of important reactions ~600-700 in both aerobic and anaerobic conditions, the number of important reactions in randomized versions of the respective cell lines are approximately <50. This shows that metabolic flux graph is dependent on both realistic stoichiometry and flux solutions and will not generate similar results for any matrix and a vector with same number of variables but lacking any biological interpretations.
