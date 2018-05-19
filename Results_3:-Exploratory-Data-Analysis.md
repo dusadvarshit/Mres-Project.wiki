@@ -27,9 +27,16 @@ The results are plotted in the figure below.
 
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Pagerank%20percentile%20vs%20absolute%20flux%20difference%20(BT-549).png)
 
-It can indeed be observed that there is more variation in the level of PageRank percentile then there is a change in absolute fluxes. In fact, it can be seen that at a given value of the absolute change in flux there is a spectrum of change in pagerank values. Alternatively put, it means that for the same change in flux values different reactions go through different changes in pagerank. This is worth investigating further into.
+It can indeed be observed that there is more variation in the level of PageRank percentile then there is a change in absolute fluxes. In fact, it can be seen that at a given value of the absolute change in flux there is a spectrum of change in PageRank values. Alternatively put, it means that for the same change in flux values different reactions go through different changes in PageRank. This is worth investigating further into.
 
 `However, the question still remains how to analyze these changes in a "useful" manner which provides valuable biological insights.`
+
+**Relative Pagerank difference with Relative Flux difference**
+Absolute flux difference may not always be the best metric because all reactions in the model are not similarly constrained. Therefore a relative measure is important. Also, PageRank percentile has one drawback. For percentile metric to be practically useful we have to ignore "nonimportant reactions" even if they are "unimportant" in only one of the situation. However, this may not be the case always as one reaction may be thoroughly "unimportant" in one situation and important in other but for sake of plotting relevant graphs, we have to ignore both of them. However, while using the relative measure for PageRank and flux we can ensure that no data point is ignored.
+
+The formula for relative measures are: 
+### V_diff = (v_aerobic-v_anaerobic)/(v_aerobic+v_anaerobic)
+### page_rank_diff = (page_rank_aerobic-page_rank_anaerobic)/(page_rank_aerobic + page_rank_anaerobic). 
 
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/PageRank%20vs%20flux%20difference%20(BT-549).png)
 
