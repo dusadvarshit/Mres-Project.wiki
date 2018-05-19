@@ -49,12 +49,17 @@ The v_diff = {1,-1} have predictable meaning i.e. some reactions have non zero f
 
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Clustering%20Information%20fluxes.png)
 
-Surprisingly, these values lie on exactly a straight line with no outliers. This is confounding as why the fluxes are in an exact ratio. Could this simply be an artifact from flux balance analysis? However, why only these reactions and this phenomenon around v_diff = 0.6 is visible in other cell lines too? Again how to classify these reactions in a meaningful connection to cancer is worth investigating!
+Surprisingly, these values lie on exactly a straight line with no outliers. This is confounding as for why the fluxes are in an exact ratio. Could this simply be an artifact from flux balance analysis? However, why only these reactions and this phenomenon around v_diff = 0.6 is visible in other cell lines too? Again how to classify these reactions in a meaningful connection to cancer is worth investigating!
 
 **Understanding the pagerank around v_diff = 0.6**
 Similar to above figure, the pagerank of the reactions with v_diff = 0.6 in both aerobic and anaerobic condition was plotted in the figure below. With obvious expectations, this graph has a number of outliers outside of main trend line. What can more be said from this graph is unclear?
 
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Clustering%20Information%20pagerank.png)
 
+**Reactions having an inverse correlation between pagerank difference and flux difference**
+In the table below, the reactions belonging to the second quadrant (anticlockwise rotation) from figure "Relative flux difference vs Relative pagerank difference". 
+It implies that the pagerank of a reaction increased from aerobic to anaerobic condition while its flux decreased from aerobic to the anaerobic condition.
 
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Inverse%20correlated%20reactions%20(2nd%20quadrant).png)
+
+These reactions and similarly reactions from fourth quadrant needs further analysis. The reactions from fourth quadrant are not mentioned because the table was too big to be captured here.
