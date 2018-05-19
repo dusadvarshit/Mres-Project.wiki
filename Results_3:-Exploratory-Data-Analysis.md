@@ -44,7 +44,12 @@ The results for this comparison can be observed in the figure above. It is worth
 
 `It is worth noting how and why these reactions differ from each other and what valuable information they contain. However, it is yet unclear how to classify and utilize this information.`
 
+**Understanding the fluxes around v_diff = 0.6**
+The v_diff = {1,-1} have predictable meaning i.e. some reactions have non zero flux in either aerobic or anaerobic conditions. It was worth exploring what is the relation of fluxes between the aerobic and anaerobic condition for v_diff = 0.6 (the flux difference around which there is very high clustering). To understand this a scatter plot is plotted for the aerobic and anaerobic fluxes for reaction having v_diff = 0.6
+
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Clustering%20Information%20fluxes.png)
+
+Surprisingly, these values lie on exactly a straight line with no outliers. This is confounding as why the fluxes are in exact ratio. Could this simply be an artifact from flux balance analysis? However, why only these reactions and this phenomenon around v_diff = 0.6 is visible in other cell lines too? Again how to classify these reactions in a meaningful connection to cancer is worth investigating!
 
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Clustering%20Information%20pagerank.png)
 
