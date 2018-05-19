@@ -34,14 +34,18 @@ It can indeed be observed that there is more variation in the level of PageRank 
 **Relative Pagerank difference with Relative Flux difference**
 Absolute flux difference may not always be the best metric because all reactions in the model are not similarly constrained. Therefore a relative measure is important. Also, PageRank percentile has one drawback. For percentile metric to be practically useful we have to ignore "nonimportant reactions" even if they are "unimportant" in only one of the situation. However, this may not be the case always as one reaction may be thoroughly "unimportant" in one situation and important in other but for sake of plotting relevant graphs, we have to ignore both of them. However, while using the relative measure for PageRank and flux we can ensure that no data point is ignored.
 
-The formula for relative measures are: 
-### V_diff = (v_aerobic-v_anaerobic)/(v_aerobic+v_anaerobic)
-### page_rank_diff = (page_rank_aerobic-page_rank_anaerobic)/(page_rank_aerobic + page_rank_anaerobic). 
+`The formula for relative measures are: `
+`V_diff = (v_aerobic-v_anaerobic)/(v_aerobic+v_anaerobic)`
+`page_rank_diff = (page_rank_aerobic-page_rank_anaerobic)/(page_rank_aerobic + page_rank_anaerobic). `
 
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/PageRank%20vs%20flux%20difference%20(BT-549).png)
 
-![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Clustering%20Information%20pagerank.png)
+The results for this comparison can be observed in the figure above. It is worth noting that there is clustering of pagerank at few flux differences. It is understood from the definition of v_diff that a large number of reactions will have v_diff = {0,1,-1} as some have zero flux in both, flux only in aerobic and flux only in anaerobic conditions. However, it is worth noting that despite same flux change there is a huge spectrum in pagerank difference. While for v_diff = 0 (PageRank change is almost clustered around zero (expectedly)), for v_diff = {1,-1 and ~0.6} the pagerank can take many different values. This is not completely surprising because pagerank is dependent on both flux value as well as the stoichiometric matrix. 
+
+`It is worth noting how and why these reactions differ from each other and what valuable information they contain. However, it is yet unclear how to classify and utilize this information.`
 
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Clustering%20Information%20fluxes.png)
+
+![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Clustering%20Information%20pagerank.png)
 
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Inverse%20correlated%20reactions%20(2nd%20quadrant).png)
