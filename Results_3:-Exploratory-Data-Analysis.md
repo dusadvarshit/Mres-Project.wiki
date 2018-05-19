@@ -27,6 +27,14 @@ The results are plotted in the figure below.
 
 ![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Pagerank%20percentile%20vs%20absolute%20flux%20difference%20(BT-549).png)
 
-It can indeed be observed that there is more variation in the level of PageRank percentile then there is a change in absolute fluxes. In fact, it can be seen that at a given value of absolute change in flux there is spectrum of change in pagerank values. Alternatively put, it means that for same change in flux values different reactions go through different changes in pagerank. This is worth investigating further into.
+It can indeed be observed that there is more variation in the level of PageRank percentile then there is a change in absolute fluxes. In fact, it can be seen that at a given value of the absolute change in flux there is a spectrum of change in pagerank values. Alternatively put, it means that for the same change in flux values different reactions go through different changes in pagerank. This is worth investigating further into.
 
 `However, the question still remains how to analyze these changes in a "useful" manner which provides valuable biological insights.`
+
+![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/PageRank%20vs%20flux%20difference%20(BT-549).png)
+
+![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Clustering%20Information%20pagerank.png)
+
+![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Clustering%20Information%20fluxes.png)
+
+![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Results/Exploratory%20Analysis/Inverse%20correlated%20reactions%20(2nd%20quadrant).png)
