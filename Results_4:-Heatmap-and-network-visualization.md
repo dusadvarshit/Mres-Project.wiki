@@ -1,0 +1,3 @@
+This page will record heat map comparison between different cell lines of NCI-60 panel via comparing their flux activation, subsystem activation and pagerank activation. However, the heat map from excel is not conducive to recording results and there is a aesthetic difficulty in visualizing heatmap of 60X60 matrix using R and python too.
+
+The network visualization also suffers from the same difficulty. As all the nodes are connecting to each other they cannot be easily visualized in a network. The troubleshooting of this is in process. Alternatively, the network can be mathematically analyzed and final results reported in a suitable format.
