@@ -1,5 +1,6 @@
 MFG is a novel graph development algorithm to analyze metabolic networks on a genome scale. 
 All units for constraints and fluxes in genome-scale models are in mmol/gDw-hr. The characterization was done in 5 different conditions:
+
 •	Standard: D-Glucose: -5, L-Glutamine: -1, D-Lactate release: 0.05
 •	noDLactate Constraint: D-Glucose: -5, L-Glutamine: -1
 •	Methotrexate: Standard + Dihydrofolate reductase knockout
