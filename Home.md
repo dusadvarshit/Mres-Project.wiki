@@ -7,5 +7,5 @@ Introduction
 Methods and
 Results.
 
-It will also contain a separate section where I will explore alternative ideas apart from mainstream work.
+**Please follow the Table of Contents to jump to the relevant sections.**
 
