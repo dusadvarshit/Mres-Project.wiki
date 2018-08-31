@@ -7,7 +7,7 @@
 5. [Background: Genome Scale Models](https://github.com/dusadvarshit/Mres-Project/wiki/Background:-Genome-Scale-Models)
 6. [Background: Cancer cell lines and their genome scale models](https://github.com/dusadvarshit/Mres-Project/wiki/Background:-Cancer-cell-lines-and-their-genome-Scale-models)
 7. [Background: Constraint Based Modelling](https://github.com/dusadvarshit/Mres-Project/wiki/Background:-Constraint-Based-Modelling)
-8. [Background: Network Analysis of Metabolism](https://github.com/dusadvarshit/Mres-Project/wiki/Background:-Network-analysis-of-metabolism)
+8. [Background: Graph theory and Metabolism](https://github.com/dusadvarshit/Mres-Project/wiki/Background:-Graph-theory-and-metabolism)
 9. [Background: Flux Dependent Graphs](https://github.com/dusadvarshit/Mres-Project/wiki/Background:-Flux-Dependent-Graphs)
 10. [Background: Network Analysis of Metabolism](https://github.com/dusadvarshit/Mres-Project/wiki/Background:-Network-analysis-of-metabolism)
 11. [Results: Characterisation of genome scale models of cancer](https://github.com/dusadvarshit/Mres-Project/wiki/Results:-Characterisation-of-Genome-scale-models-of-cancer)
