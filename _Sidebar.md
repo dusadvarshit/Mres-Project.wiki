@@ -11,7 +11,7 @@
 9. [Background: Flux Dependent Graphs](https://github.com/dusadvarshit/Mres-Project/wiki/Background:-Flux-Dependent-Graphs)
 10. [Results: Experimental Strategy](https://github.com/dusadvarshit/Mres-Project/wiki/Experimental-Strategy)
 11. [Results: Characterisation of genome scale models of cancer](https://github.com/dusadvarshit/Mres-Project/wiki/Results:-Characterisation-of-Genome-scale-models-of-cancer)
-12. [Results: Model Cross-Validation with published results](https://github.com/dusadvarshit/Mres-Project/wiki/Results:-Model-Cross-Validation)
+12. [Results: Model Cross-Validation with published results](https://github.com/dusadvarshit/Mres-Project/wiki/Results:-Cross-Validation-with-published-results)
 13. [Results: Charcaterization of MFG properties](https://github.com/dusadvarshit/Mres-Project/wiki/Result:-Characterisation-of-MFG-properties)
 14. [Results: Model Randomization](https://github.com/dusadvarshit/Mres-Project/wiki/Results:-Model-Randomisation)
 15. [Discussions](https://github.com/dusadvarshit/Mres-Project/wiki/Discussions)
