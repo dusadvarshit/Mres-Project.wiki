@@ -1,59 +1,73 @@
-1.	Khalil, A. S. & Collins, J. J. Synthetic biology: applications come of age. Nat. Rev. Genet. 11, 367–79 (2010).
-2.	Palsson, B. Systems biology : properties of reconstructed networks. (Cambridge University Press, 2006).
-3.	Lambert, N. et al. Quantum biology. Nat. Phys. 9, 10–18 (2013).
-4.	Simpson, M. L., Sayler, G. S., Fleming, J. T. & Applegate, B. Whole-cell biocomputing. Trends Biotechnol. 19, 317–323 (2001).
-5.	Editors: L.J. Mix, J. C. A. A. M. M. A. C. M. J. R. S. N. R. F. J. S. K. von B. and O. Z. & Authors: L. Billings, V. C. M. C. G. J. D. S. D. D.-G. E. J. J. O. J. J. C. L. M. S. R. J. R. J. D. R. R. T. S. and S. V. The Astrobiology Primer: An Outline of General Knowledge—Version 1, 2006. Astrobiology 6, 735–813 (2006).
-6.	Trewavas, A. A Brief History of Systems Biology. Plant Cell 18, 2420–2430 (2006).
-7.	Wang, E. Cancer systems biology. (CRC Press, 2010).
-8.	Chin, L., Andersen, J. N. & Futreal, P. A. Cancer genomics: From discovery science to personalized medicine. Nat. Med. 17, 297–303 (2011).
-9.	Li, B., He, X., Jia, W. & Li, H. Novel Applications of Metabolomics in Personalized Medicine: A Mini-Review. Molecules 22, 1173 (2017).
-10.	DeBerardinis, R. J. & Thompson, C. B. Cellular metabolism and disease: what do metabolic outliers teach us? Cell 148, 1132–44 (2012).
-11.	Pavlova, N. N. & Thompson, C. B. The Emerging Hallmarks of Cancer Metabolism. Cell Metab. 23, 27–47 (2016).
-12.	Hanahan, D. & Weinberg, R. A. Hallmarks of cancer: The next generation. Cell 144, 646–674 (2011).
-13.	DeBerardinis, R. J. & Chandel, N. S. Fundamentals of cancer metabolism. Sci. Adv. 2, e1600200–e1600200 (2016).
-14.	Chen, X., Qian, Y. & Wu, S. The Warburg effect: Evolving interpretations of an established concept. Free Radic. Biol. Med. 79, 253–263 (2015).
-15.	Ward, P. S. & Thompson, C. B. Metabolic Reprogramming: A Cancer Hallmark Even Warburg Did Not Anticipate. Cancer Cell 21, 297–308 (2012).
-16.	Laurenti, G. & Tennant, D. A. Isocitrate dehydrogenase (IDH), succinate dehydrogenase (SDH), fumarate hydratase (FH): three players for one phenotype in cancer? Biochem. Soc. Trans. 44, 1111–1116 (2016).
-17.	Rajagopalan, P. T. R. et al. Interaction of dihydrofolate reductase with methotrexate: ensemble and single-molecule kinetics. Proc. Natl. Acad. Sci. U. S. A. 99, 13481–6 (2002).
-18.	Cole, P. D., Zebala, J. A. & Kamen, B. A. Antimetabolites: A new perspective. Drug Discov. Today Ther. Strateg. 2, 337–342 (2005).
-19.	Mini, E., Nobili, S., Caciagli, B., Landini, I. & Mazzei, T. Cellular pharmacology of gemcitabine. Ann. Oncol. 17, v7–v12 (2006).
-20.	Koç, A., Wheeler, L. J., Mathews, C. K. & Merrill, G. F. Hydroxyurea arrests DNA replication by a mechanism that preserves basal dNTP pools. J. Biol. Chem. 279, 223–30 (2004).
-21.	van Geldermalsen, M. et al. Benzylserine inhibits breast cancer cell growth by disrupting intracellular amino acid homeostasis and triggering amino acid response pathways. BMC Cancer 18, 689 (2018).
-22.	Straub, S. G., Yajima, H., Komatsu, M., Aizawa, T. & Sharp, G. W. G. The effects of cerulenin, an inhibitor of protein acylation, on the two phases of glucose-stimulated insulin secretion. Diabetes 51 Suppl 1, S91-5 (2002).
-23.	Yizhak, K. Developing Genome-Scale Computational Methods for Studying Human Metabolic Disorders Acknowledgments. (2015).
-24.	Karr, J. R. et al. A whole-cell computational model predicts phenotype from genotype. Cell 150, 389–401 (2012).
-25.	Palsson, B. Systems biology : constraint-based reconstruction and analysis.
-26.	Thiele, I. & Palsson, B. Ø. A protocol for generating a high-quality genome-scale metabolic reconstruction. Nat. Protoc. 5, 93–121 (2010).
-27.	Duarte, N. C. et al. Global reconstruction of the human metabolic network based on genomic and bibliomic data. Proc. Natl. Acad. Sci. U. S. A. 104, 1777–82 (2007).
-28.	Devoid, S. et al. Automated Genome Annotation and Metabolic Model Reconstruction in the SEED and Model SEED. in Methods in molecular biology (Clifton, N.J.) 985, 17–45 (2013).
-29.	Yizhak, K. et al. Phenotype-based cell-specific metabolic modeling reveals metabolic liabilities of cancer. Elife 3, 1–23 (2014).
-30.	Feist, A. M., Herrgård, M. J., Thiele, I., Reed, J. L. & Palsson, B. Ø. Reconstruction of biochemical networks in microorganisms. Nat. Rev. Microbiol. 7, 129–43 (2009).
-31.	Yizhak, K., Chaneton, B., Gottlieb, E. & Ruppin, E. Modeling cancer metabolism on a genome scale. Mol. Syst. Biol. 11, 817–817 (2015).
-32.	Agren, R. et al. Reconstruction of Genome-Scale Active Metabolic Networks for 69 Human Cell Types and 16 Cancer Types Using INIT. PLoS Comput. Biol. 8, e1002518 (2012).
-33.	Wang, Y., Eddy, J. A. & Price, N. D. Reconstruction of genome-scale metabolic models for 126 human tissues using mCADRE. BMC Syst. Biol. 6, 153 (2012).
-34.	Agren, R. et al. Identification of anticancer drugs for hepatocellular carcinoma through personalized genome-scale metabolic modeling. Mol. Syst. Biol. 10, 721 (2014).
-35.	Lewis, N. E. & Abdel-Haleem, A. M. The evolution of genome-scale models of cancer metabolism. Front. Physiol. 4, 237 (2013).
-36.	Ghaffari, P., Mardinoglu, A. & Nielsen, J. Cancer Metabolism: A Modeling Perspective. Front. Physiol. 6, 382 (2015).
-37.	Nilsson, A. & Nielsen, J. Genome scale metabolic modeling of cancer. Metab. Eng. 43, 103–112 (2017).
-38.	Chabner, B. A. NCI-60 Cell Line Screening: A Radical Departure in its Time. J. Natl. Cancer Inst. 108, djv388 (2016).
-39.	Zeeberg, B. R. et al. GoMiner: a resource for biological interpretation of genomic and proteomic data. Genome Biol. 4, R28 (2003).
-40.	Shankavaram, U. T. et al. CellMiner: a relational database and query tool for the NCI-60 cancer cell lines. BMC Genomics 10, 277 (2009).
-41.	Folger, O. et al. Predicting selective drug targets in cancer through metabolic networks. Mol. Syst. Biol. 7, 501–501 (2014).
-42.	Yizhak, K. et al. A computational study of the Warburg effect identifies metabolic targets inhibiting cancer migration. Mol. Syst. Biol. 10, 744 (2014).
-43.	Ghaffari, P. et al. Identifying anti-growth factors for human cancer cell lines through genome-scale metabolic modeling. Sci. Rep. 5, 8183 (2015).
-44.	Feist, A. M. & Palsson, B. O. The biomass objective function. Curr. Opin. Microbiol. 13, 344–349 (2010).
-45.	Mardinoglu, A. & Nielsen, J. New paradigms for metabolic modeling of human cells. Curr. Opin. Biotechnol. 34, 91–97 (2015).
-46.	Orth, J. D., Thiele, I. & Palsson, B. Ø. What is flux balance analysis? Nat. Biotechnol. 28, 245–248 (2010).
-47.	Newman, M. E. J. (Mark E. J. . Networks : an introduction. (Oxford University Press, 2010).
-48.	Junker, B. H. & Schreiber, F. Analysis of biological networks. (Wiley-Interscience, 2008).
-49.	Chac, G. B. & February, M. Network Analysis and Modeling in Systems Biology. (2017).
-50.	Ma, H.-W. & Zeng, A.-P. The connectivity structure, giant strong component and centrality of metabolic networks. Bioinformatics 19, 1423–30 (2003).
-51.	Ma, H.-W., Zhao, X.-M., Yuan, Y.-J. & Zeng, A.-P. Decomposition of metabolic network into functional modules based on the global connectivity structure of reaction graph. Bioinformatics 20, 1870–1876 (2004).
-52.	Beguerisse-Díaz, M., Bosque, G., Oyarzún, D., Picó, J. & Barahona, M. Flux-dependent graphs for metabolic networks. 1–25 (2016).
-53.	Shlomi, T., Benyamini, T., Gottlieb, E., Sharan, R. & Ruppin, E. Genome-Scale Metabolic Modeling Elucidates the Role of Proliferative Adaptation in Causing the Warburg Effect. PLoS Comput. Biol. 7, e1002018 (2011).
-54.	Vazquez, A., Liu, J., Zhou, Y. & Oltvai, Z. N. Catabolic efficiency of aerobic glycolysis: The Warburg effect revisited. BMC Syst. Biol. 4, 58 (2010).
-55.	Vazquez, A. & Oltvai, Z. N. Molecular Crowding Defines a Common Origin for the Warburg Effect in Proliferating Cells and the Lactate Threshold in Muscle Physiology. PLoS One 6, e19538 (2011).
-56.	Frezza, C. et al. Haem oxygenase is synthetically lethal with the tumour suppressor fumarate hydratase. Nature 477, 225–228 (2011).
-57.	Nam, H. et al. A Systems Approach to Predict Oncometabolites via Context-Specific Genome-Scale Metabolic Networks. PLoS Comput. Biol. 10, e1003837 (2014).
-58.	Jain, M. et al. Metabolite Profiling Identifies a Key Role for Glycine in Rapid Cancer Cell Proliferation. Science (80-. ). 336, 1040–1044 (2012).
+Agren, R., Bordel, S., Mardinoglu, A., Pornputtapong, N., et al. (2012) Reconstruction of Genome-Scale Active Metabolic Networks for 69 Human Cell Types and 16 Cancer Types Using INIT Costas D. Maranas (ed.). PLoS Computational Biology. [Online] 8 (5), e1002518. Available from: doi:10.1371/journal.pcbi.1002518 [Accessed: 14 July 2018].
+Agren, R., Mardinoglu, A., Asplund, A., Kampf, C., et al. (2014a) Identification of anticancer drugs for hepatocellular carcinoma through personalized genome-scale metabolic modeling. Molecular systems biology. [Online] 10, 721. Available from: http://www.ncbi.nlm.nih.gov/pubmed/24646661 [Accessed: 14 July 2018].
+Agren, R., Mardinoglu, A., Asplund, A., Kampf, C., et al. (2014b) Identification of anticancer drugs for hepatocellular carcinoma through personalized genome-scale metabolic modeling. Molecular systems biology. [Online] 10, 721. Available from: http://www.ncbi.nlm.nih.gov/pubmed/24646661 [Accessed: 16 July 2018].
+Asgari, Y., Salehzadeh-Yazdi, A., Schreiber, F. & Masoudi-Nejad, A. (2013) Controllability in cancer metabolic networks according to drug targets as driver nodes. PLoS ONE. [Online] 8 (11), 1–12. Available from: doi:10.1371/journal.pone.0079397.
+Aurich, M.K., Fleming, R.M.T. & Thiele, I. (2017) A systems approach reveals distinct metabolic strategies among the NCI-60 cancer cell lines. PLOS Computational Biology. [Online] 13 (8), e1005698. Available from: doi:10.1371/journal.pcbi.1005698.
+Basler, G., Nikoloski, Z., Larhlimi, A., Barabási, A.-L., et al. (2016) Control of fluxes in metabolic networks. Genome research. [Online] 26 (7), 956–968. Available from: doi:10.1101/gr.202648.115 [Accessed: 20 August 2018].
+Beguerisse-Díaz, M., Bosque, G., Oyarzún, D., Picó, J., et al. (2018) Flux-dependent graphs for metabolic networks. npj Systems Biology and Applications. [Online] 4 (1), 32. Available from: doi:10.1038/s41540-018-0067-y [Accessed: 14 August 2018].
+Bordel, S., Agren, R. & Nielsen, J. (2010) Sampling the Solution Space in Genome-Scale Metabolic Networks Reveals Transcriptional Regulation in Key Enzymes Jennifer L. Reed (ed.). PLoS Computational Biology. [Online] 6 (7), e1000859. Available from: doi:10.1371/journal.pcbi.1000859 [Accessed: 21 August 2018].
+Chen, X., Qian, Y. & Wu, S. (2015) The Warburg effect: Evolving interpretations of an established concept. Free Radical Biology and Medicine. [Online] 79, 253–263. Available from: doi:10.1016/j.freeradbiomed.2014.08.027.
+Chindelevitch, L., Trigg, J., Regev, A. & Berger, B. (2014) An exact arithmetic toolbox for a consistent and reproducible structural analysis of metabolic network models. Nature Communications. [Online] 5 (1), 4893. Available from: doi:10.1038/ncomms5893 [Accessed: 29 July 2018].
+Cole, P.D., Zebala, J.A. & Kamen, B.A. (2005) Antimetabolites: A new perspective. Drug Discovery Today: Therapeutic Strategies. [Online] 2 (4), 337–342. Available from: doi:10.1016/J.DDSTR.2005.11.004 [Accessed: 14 July 2018].
+DeBerardinis, R.J. & Chandel, N.S. (2016) Fundamentals of cancer metabolism. Science Advances. [Online] 2 (5), e1600200–e1600200. Available from: doi:10.1126/sciadv.1600200 [Accessed: 14 July 2018].
+DeBerardinis, R.J. & Thompson, C.B. (2012) Cellular metabolism and disease: what do metabolic outliers teach us? Cell. [Online] 148 (6), 1132–1144. Available from: doi:10.1016/j.cell.2012.02.032 [Accessed: 14 July 2018].
+Devoid, S., Overbeek, R., DeJongh, M., Vonstein, V., et al. (2013) Automated Genome Annotation and Metabolic Model Reconstruction in the SEED and Model SEED. In: Methods in molecular biology (Clifton, N.J.). [Online]. pp. 17–45. Available from: doi:10.1007/978-1-62703-299-5_2 [Accessed: 14 July 2018].
+Dolfi, S.C., Chan, L.L.-Y., Qiu, J., Tedeschi, P.M., et al. (2013) The metabolic demands of cancer cells are coupled to their size and protein synthesis rates. Cancer & Metabolism. [Online] 1 (1), 20. Available from: doi:10.1186/2049-3002-1-20 [Accessed: 29 July 2018].
+Duarte, N.C., Becker, S.A., Jamshidi, N., Thiele, I., et al. (2007) Global reconstruction of the human metabolic network based on genomic and bibliomic data. Proceedings of the National Academy of Sciences of the United States of America. [Online] 104 (6), 1777–1782. Available from: doi:10.1073/pnas.0610772104 [Accessed: 14 July 2018].
+Estrada, E. & Rodríguez-Velázquez, J.A. (2005) Subgraph centrality in complex networks. Physical Review E. [Online] 71 (5), 056103. Available from: doi:10.1103/PhysRevE.71.056103 [Accessed: 23 August 2018].
+Feist, A.M., Herrgård, M.J., Thiele, I., Reed, J.L., et al. (2009) Reconstruction of biochemical networks in microorganisms. Nature reviews. Microbiology. [Online] 7 (2), 129–143. Available from: doi:10.1038/nrmicro1949.
+Feist, A.M. & Palsson, B.O. (2010) The biomass objective function. Current Opinion in Microbiology. [Online] 13 (3), 344–349. Available from: doi:10.1016/j.mib.2010.03.003 [Accessed: 14 July 2018].
+Folger, O., Jerby, L., Frezza, C., Gottlieb, E., et al. (2011) Predicting selective drug targets in cancer through metabolic networks. Molecular Systems Biology. [Online] 7 (1), 501–501. Available from: doi:10.1038/msb.2011.35 [Accessed: 14 July 2018].
+Frezza, C., Zheng, L., Folger, O., Rajagopalan, K.N., et al. (2011) Haem oxygenase is synthetically lethal with the tumour suppressor fumarate hydratase. Nature. [Online] 477 (7363), 225–228. Available from: doi:10.1038/nature10363.
+Ghaffari, P., Mardinoglu, A., Asplund, A., Shoaie, S., et al. (2015) Identifying anti-growth factors for human cancer cell lines through genome-scale metabolic modeling. Scientific Reports. [Online] 5 (1), 8183. Available from: doi:10.1038/srep08183 [Accessed: 14 July 2018].
+Ghaffari, P., Mardinoglu, A. & Nielsen, J. (2015) Cancer Metabolism: A Modeling Perspective. Frontiers in Physiology. [Online] 6, 382. Available from: doi:10.3389/fphys.2015.00382 [Accessed: 1 June 2018].
+Gleich, D.F. (2015) PageRank Beyond the Web. SIAM Review. [Online] 57 (3), 321–363. Available from: doi:10.1137/140976649 [Accessed: 21 August 2018].
+Güell, O. (2017) A Network-Based Approach to Cell Metabolism. First. [Online]. Cham, Springer. Available from: doi:10.1007/978-3-319-64000-6.
+Hanahan, D. & Weinberg, R.A. (2011) Hallmarks of cancer: The next generation. Cell. [Online] 144 (5), 646–674. Available from: doi:10.1016/j.cell.2011.02.013.
+Heavner, B.D., Smallbone, K., Barker, B., Mendes, P., et al. (2012) Yeast 5 – an expanded reconstruction of the Saccharomyces cerevisiae metabolic network. BMC Systems Biology. [Online] 6 (1), 55. Available from: doi:10.1186/1752-0509-6-55 [Accessed: 29 July 2018].
+Heirendt, L., Arreckx, S., Pfau, T., Mendoza, S.N., et al. (2018) Creation and analysis of biochemical constraint-based models: the COBRA Toolbox v3.0. Nature Protocols. [Online] 2 (3), 1290–1307. Available from: doi:10.1038/protex.2011.234 [Accessed: 29 July 2018].
+Jain, M., Nilsson, R., Sharma, S., Madhusudhan, N., et al. (2012) Metabolite Profiling Identifies a Key Role for Glycine in Rapid Cancer Cell Proliferation. Science. [Online] 336 (6084), 1040–1044. Available from: doi:10.1126/science.1218595 [Accessed: 17 July 2018].
+Jalili, M., Salehzadeh-Yazdi, A., Gupta, S., Wolkenhauer, O., et al. (2016) Evolution of Centrality Measurements for the Detection of Essential Proteins in Biological Networks. Frontiers in Physiology. [Online] 7, 375. Available from: doi:10.3389/fphys.2016.00375 [Accessed: 22 August 2018].
+Jeong, H., Mason, S.P., Barabási, A.-L. & Oltvai, Z.N. (2001) Lethality and centrality in protein networks. Nature. [Online] 411 (6833), 41–42. Available from: doi:10.1038/35075138 [Accessed: 22 August 2018].
+Jerby, L., Shlomi, T. & Ruppin, E. (2010) Computational reconstruction of tissue-specific metabolic models: application to human liver metabolism. Molecular Systems Biology. [Online] 6, 401. Available from: doi:10.1038/msb.2010.56 [Accessed: 1 August 2018].
+Joyce, A.R. & Palsson, B.Ø. (2008) Predicting Gene Essentiality Using Genome-Scale in Silico Models. In: From: Methods in Molecular Biology. [Online]. Microbial Gene Essentiality. pp. 433–457. Available from: doi:10.1007/978-1-59745-321-9_30 [Accessed: 23 August 2018].
+Junker, B.H. & Schreiber, F. (2008) Analysis of Biological Networks. Wiley Series on Bioinformatics: Computational Techniques and Engineering. Bjrn H. Junker & Falk Schreiber (eds.). [Online]. Hoboken, NJ, USA, John Wiley & Sons, Inc. Available from: doi:10.1002/9780470253489 [Accessed: 14 July 2018].
+Kang, K.P., Lee, S. & Kang, S.K. (2006) D-lactic acidosis in humans: review of update. Electrolyte & blood pressure : E & BP. [Online] 4 (1), 53–56. Available from: doi:10.5049/EBP.2006.4.1.53 [Accessed: 21 August 2018].
+Laurenti, G. & Tennant, D.A. (2016) Isocitrate dehydrogenase (IDH), succinate dehydrogenase (SDH), fumarate hydratase (FH): three players for one phenotype in cancer? Biochemical Society Transactions. [Online] 44 (4), 1111–1116. Available from: doi:10.1042/BST20160099.
+Lewis, N.E. & Abdel-Haleem, A.M. (2013) The evolution of genome-scale models of cancer metabolism. Frontiers in Physiology. [Online] 4, 237. Available from: doi:10.3389/fphys.2013.00237 [Accessed: 14 July 2018].
+Ma, H.-W. & Zeng, A.-P. (2003) The connectivity structure, giant strong component and centrality of metabolic networks. Bioinformatics (Oxford, England). [Online] 19 (11), 1423–1430. Available from: http://www.ncbi.nlm.nih.gov/pubmed/12874056 [Accessed: 14 July 2018].
+Ma, H.-W., Zhao, X.-M., Yuan, Y.-J. & Zeng, A.-P. (2004) Decomposition of metabolic network into functional modules based on the global connectivity structure of reaction graph. Bioinformatics. [Online] 20 (12), 1870–1876. Available from: doi:10.1093/bioinformatics/bth167 [Accessed: 14 July 2018].
+Mahadevan, R. & Palsson, B.O. (2005) Properties of metabolic networks: structure versus function. Biophysical journal. [Online] 88 (1), L07-9. Available from: doi:10.1529/biophysj.104.055723 [Accessed: 18 August 2018].
+Mardinoglu, A. & Nielsen, J. (2015) New paradigms for metabolic modeling of human cells. Current Opinion in Biotechnology. [Online] 34, 91–97. Available from: doi:10.1016/j.copbio.2014.12.013.
+Nam, H., Campodonico, M., Bordbar, A., Hyduke, D.R., et al. (2014) A Systems Approach to Predict Oncometabolites via Context-Specific Genome-Scale Metabolic Networks Yanay Ofran (ed.). PLoS Computational Biology. [Online] 10 (9), e1003837. Available from: doi:10.1371/journal.pcbi.1003837 [Accessed: 16 July 2018].
+Newman, M. (2010) Networks: An Introduction. [Online]. Oxford, Oxford University Press. Available from: doi:10.1093/acprof:oso/9780199206650.001.0001 [Accessed: 14 July 2018].
+Nijman, S.M.B. (2011) Synthetic lethality: general principles, utility and detection using genetic screens in human cells. FEBS letters. [Online] 585 (1), 1–6. Available from: doi:10.1016/j.febslet.2010.11.024 [Accessed: 29 July 2018].
+Nilsson, A. & Nielsen, J. (2017) Genome scale metabolic modeling of cancer. Metabolic Engineering. [Online] 43 (Pt B), 103–112. Available from: doi:10.1016/j.ymben.2016.10.022 [Accessed: 14 July 2018].
+O’Neil, N.J., Bailey, M.L. & Hieter, P. (2017) Synthetic lethality and cancer. Nature Reviews Genetics. [Online] 18 (10), 613–623. Available from: doi:10.1038/nrg.2017.47 [Accessed: 18 August 2018].
+Orth, J.D., Thiele, I. & Palsson, B.Ø. (2010) What is flux balance analysis? Nature Biotechnology. [Online] 28 (3), 245–248. Available from: doi:10.1038/nbt.1614 [Accessed: 14 July 2018].
+Page, L., Brin, S., Motwani, R. & Winograd, T. (1999) The PageRank Citation Ranking: Bringing Order to the Web. [Online] Available from: http://ilpubs.stanford.edu:8090/422/ [Accessed: 21 August 2018].
+Palsson, B. (2015) Systems biology : constraint-based reconstruction and analysis. First. [Online]. Cambridge, Cambridge University Press. Available from: www.cambridge.org/9781107038851 [Accessed: 14 July 2018].
+Pavlova, N.N. & Thompson, C.B. (2016) The Emerging Hallmarks of Cancer Metabolism. Cell Metabolism. [Online] 23 (1), 27–47. Available from: doi:10.1016/j.cmet.2015.12.006.
+Ponce-de-León, M., Montero, F. & Peretó, J. (2013) Solving gap metabolites and blocked reactions in genome-scale models: application to the metabolic network of Blattabacterium cuenoti. BMC Systems Biology. [Online] 7 (1), 114. Available from: doi:10.1186/1752-0509-7-114 [Accessed: 17 August 2018].
+Pratapa, A., Balachandran, S. & Raman, K. (2015) Fast-SL: an efficient algorithm to identify synthetic lethal sets in metabolic networks. Bioinformatics. [Online] 31 (20), 3299–3305. Available from: doi:10.1093/bioinformatics/btv352 [Accessed: 18 August 2018].
+Rajagopalan, P.T.R., Zhang, Z., McCourt, L., Dwyer, M., et al. (2002) Interaction of dihydrofolate reductase with methotrexate: ensemble and single-molecule kinetics. Proceedings of the National Academy of Sciences of the United States of America. [Online] 99 (21), 13481–13486. Available from: doi:10.1073/pnas.172501499 [Accessed: 2 February 2018].
+Raman, K. & Chandra, N. (2009) Flux balance analysis of biological systems: applications and challenges. Briefings in Bioinformatics. [Online] 10 (4), 435–449. Available from: doi:10.1093/bib/bbp011 [Accessed: 11 December 2017].
+Ravikrishnan, A. & Raman, K. (2015) Critical assessment of genome-scale metabolic networks: the need for a unified standard. Briefings in Bioinformatics. [Online] 16 (6), 1057–1068. Available from: doi:10.1093/bib/bbv003 [Accessed: 29 July 2018].
+del Rio, G., Koschützki, D. & Coello, G. (2009) How to identify essential genes from molecular networks? BMC Systems Biology. [Online] 3 (1), 102. Available from: doi:10.1186/1752-0509-3-102 [Accessed: 23 August 2018].
+Suthers, P.F., Zomorrodi, A. & Maranas, C.D. (2009) Genome-scale gene/reaction essentiality and synthetic lethality analysis. Molecular systems biology. [Online] 5 (1), 301. Available from: doi:10.1038/msb.2009.56 [Accessed: 19 August 2018].
+Thiele, I., Hyduke, D.R., Steeb, B., Fankam, G., et al. (2011) A community effort towards a knowledge-base and mathematical model of the human pathogen Salmonella Typhimurium LT2. BMC Systems Biology. [Online] 5 (1), 8. Available from: doi:10.1186/1752-0509-5-8 [Accessed: 29 July 2018].
+Thiele, I. & Palsson, B.Ø. (2010a) A protocol for generating a high-quality genome-scale metabolic reconstruction. Nature protocols. [Online] 5 (1), 93–121. Available from: doi:10.1038/nprot.2009.203.
+Thiele, I. & Palsson, B.Ø. (2010b) Reconstruction annotation jamborees: a community approach to systems biology. Molecular systems biology. [Online] 6 (1), 361. Available from: doi:10.1038/msb.2010.15 [Accessed: 29 July 2018].
+Thiele, I., Swainston, N., Fleming, R.M.T., Hoppe, A., et al. (2013) A community-driven global reconstruction of human metabolism. Nature Biotechnology. [Online] 31 (5), 419–425. Available from: doi:10.1038/nbt.2488 [Accessed: 29 July 2018].
+Wagner, A. & Fell, D.A. (2001) The small world inside large metabolic networks. Proceedings of the Royal Society B: Biological Sciences. [Online] 268 (1478), 1803–1810. Available from: doi:10.1098/rspb.2001.1711 [Accessed: 9 January 2018].
+Wang, E. (2010) Cancer systems biology. CRC Press.
+Wang, Y., Eddy, J.A. & Price, N.D. (2012) Reconstruction of genome-scale metabolic models for 126 human tissues using mCADRE. BMC Systems Biology. [Online] 6 (1), 153. Available from: doi:10.1186/1752-0509-6-153 [Accessed: 14 July 2018].
+Warburg, O., Wind, F. & Negelein, E. (1927) THE METABOLISM OF TUMORS IN THE BODY. The Journal of general physiology. [Online] 8 (6), 519–530. Available from: http://www.ncbi.nlm.nih.gov/pubmed/19872213 [Accessed: 19 August 2018].
+Ward, P.S. & Thompson, C.B. (2012) Metabolic Reprogramming: A Cancer Hallmark Even Warburg Did Not Anticipate. Cancer Cell. [Online] 21 (3), 297–308. Available from: doi:10.1016/j.ccr.2012.02.014.
+Yizhak, K. (2015) Developing Genome-Scale Computational Methods for Studying Human Metabolic Disorders Acknowledgments. (February).
+Yizhak, K., Chaneton, B., Gottlieb, E. & Ruppin, E. (2015) Modeling cancer metabolism on a genome scale. Molecular Systems Biology. [Online] 11 (6), 817–817. Available from: doi:10.15252/msb.20145307.
+Yizhak, K., Le Dévédec, S.E., Rogkoti, V.M., Baenke, F., et al. (2014a) A computational study of the Warburg effect identifies metabolic targets inhibiting cancer migration. Molecular systems biology. [Online] 10, 744. Available from: http://www.ncbi.nlm.nih.gov/pubmed/25086087 [Accessed: 14 July 2018].
+Yizhak, K., Gaude, E., Le Dévédec, S., Waldman, Y.Y., et al. (2014b) Phenotype-based cell-specific metabolic modeling reveals metabolic liabilities of cancer. eLife. [Online] 3. Available from: doi:10.7554/eLife.03641 [Accessed: 14 July 2018].
+Yizhak, K., Gaude, E., Le Dévédec, S., Waldman, Y.Y., et al. (2014c) Phenotype-based cell-specific metabolic modeling reveals metabolic liabilities of cancer. eLife. [Online] 3 (November), 1–23. Available from: doi:10.7554/eLife.03641.
+Zielinski, D.C., Jamshidi, N., Corbett, A.J., Bordbar, A., et al. (2017) Systems biology analysis of drivers underlying hallmarks of cancer cell metabolism. Scientific Reports. [Online] 7, 1–14. Available from: doi:10.1038/srep41241.
 
