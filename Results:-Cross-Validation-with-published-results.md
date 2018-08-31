@@ -27,6 +27,6 @@ After the discrepancy between D-Lactate and L-Lactate was solved, we tested the 
 
 According to Yizhak et al, (2014a), an infinite amount of oxygen uptake will derail the observation of Lactate production in some of the flux solutions. Therefore, the threshold level of oxygen uptake below which the corresponding model will always secrete L-Lactate was identified. This was done by decreasing the amount of oxygen in steps from a very high value until the minimum amount of L-Lactate production (estimated using flux variability analysis) becomes positive. Apart from D-lactate secretion, glucose, and glutamine uptake were fixed to -5 mmol•gDw-1•hr-1 and -1 mmol•gDw-1•hr-1 respectively. These values were determined based on the published results of Yizhak et al, (2014a). There they claimed that most cell line models agree with Warburg effect under these constraints. The results for this analysis are shown in Fig 12 and 13. Figure 12 display the sensitivity analysis of minimum L-Lactate production with a change in oxygen in cell line BT-549. BT-549 produces no L-Lactate above oxygen uptake of -6 mmol•gDw-1•hr-1 Figure 13 shows the threshold level of oxygen for each of the cell line below which they guarantee the production of L-Lactate.
 
-![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Background/All%20Cellines%20oxygen%20threshold_1.jpg)
+![](https://github.com/dusadvarshit/Mres-Project/blob/master/Data/Background/Warburg%20effect.png)
 
 
