@@ -10,7 +10,7 @@ In second check the effect of known cancer metabolic drugs was simulated on the 
 
 For Nam models, only Pemetrexed and Mercaptopurine made any effect on biomass growth (Figure 10(b)). However, the results from both the analysis do not critically categorize either group of models as “good” or “bad” but judge them for their reliability to predict correct results without needing further constraining of the models. The Nam models may well provide valid results if constrained with biologically relevant flux bounds. However, this is outside of both the requirements as well as the scope of this study and have not been investigated further. All the further analysis was done with PRIME models.
 
-**### Simulating the Warburg effect**
+### **Simulating the Warburg effect**
 Till now, we studied GEMs for their topological properties and ability to correctly simulate biomass objective function. However, the needs of this study required to access an accurate steady-state flux distribution of all the other reactions as well. PRIME models have been verified to predict flux distributions which concord well with experimental values. Nonetheless, to ensure that all future flux distribution used in this study are generated under appropriate constraints we studied them to replicate the Warburg effect, in context of NCI-60 models, which was defined in original publications by Yizhak et al., (2014b) as follows:
 
 _“In the presence of sufficient (but not infinite oxygen) with the objective of biomass maximization the minimum amount of Lactate secretion from cancer models will be greater than 0.”_
