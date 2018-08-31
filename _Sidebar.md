@@ -13,6 +13,9 @@
 11. [Results: Characterisation of genome scale models of cancer](https://github.com/dusadvarshit/Mres-Project/wiki/Results:-Characterisation-of-Genome-scale-models-of-cancer)
 12. [Results: Model Cross-Validation with published results](https://github.com/dusadvarshit/Mres-Project/wiki/Results:-Cross-Validation-with-published-results)
 13. [Results: Charcaterization of MFG properties](https://github.com/dusadvarshit/Mres-Project/wiki/Result:-Characterisation-of-MFG-properties)
-14. [Results: Model Randomization](https://github.com/dusadvarshit/Mres-Project/wiki/Results:-Model-Randomisation)
-15. [Discussions](https://github.com/dusadvarshit/Mres-Project/wiki/Discussions)
-16. [References](https://github.com/dusadvarshit/Mres-Project/wiki/References)
+14. [Discussions](https://github.com/dusadvarshit/Mres-Project/wiki/Discussions)
+15. [Conclusions](https://github.com/dusadvarshit/Mres-Project/wiki/Conclusions)
+16. [Future Works](https://github.com/dusadvarshit/Mres-Project/wiki/Future-Works)
+17. [Acknowledgements](https://github.com/dusadvarshit/Mres-Project/wiki/Acknowledgements)
+18. [References](https://github.com/dusadvarshit/Mres-Project/wiki/References)
+
