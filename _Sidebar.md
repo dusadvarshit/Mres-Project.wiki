@@ -9,7 +9,7 @@
 7. [Background: Constraint Based Modelling](https://github.com/dusadvarshit/Mres-Project/wiki/Background:-Constraint-Based-Modelling)
 8. [Background: Graph theory and Metabolism](https://github.com/dusadvarshit/Mres-Project/wiki/Background:-Graph-theory-and-metabolism)
 9. [Background: Flux Dependent Graphs](https://github.com/dusadvarshit/Mres-Project/wiki/Background:-Flux-Dependent-Graphs)
-10. [Background: Experimental Strategy](https://github.com/dusadvarshit/Mres-Project/wiki/Background:-Network-analysis-of-metabolism)
+10. [Background: Experimental Strategy](https://github.com/dusadvarshit/Mres-Project/wiki/Experimental-Strategy)
 11. [Results: Characterisation of genome scale models of cancer](https://github.com/dusadvarshit/Mres-Project/wiki/Results:-Characterisation-of-Genome-scale-models-of-cancer)
 12. [Results: Model Cross-Validation](https://github.com/dusadvarshit/Mres-Project/wiki/Results:-Model-Cross-Validation)
 13. [Results: Charcaterization of MFG properties](https://github.com/dusadvarshit/Mres-Project/wiki/Result:-Characterisation-of-MFG-properties)
